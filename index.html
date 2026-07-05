@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Well Soon ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    overflow:hidden;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffc3a0);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.container{
+    z-index:2;
+    color:white;
+    padding:20px;
+}
+
+h1{
+    font-size:4rem;
+    margin-bottom:20px;
+    animation:pulse 1.5s infinite;
+}
+
+.message{
+    font-size:1.4rem;
+    max-width:700px;
+    line-height:1.8;
+}
+
+.song-box{
+    margin-top:30px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    border-radius:20px;
+}
+
+.song-box h2{
+    margin-bottom:10px;
+}
+
+.song-box p{
+    margin:8px 0;
+}
+
+.heart{
+    position:absolute;
+    bottom:-50px;
+    color:#ff1744;
+    animation:float linear infinite;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+@keyframes pulse{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+}
+
+.typing{
+    border-right:3px solid white;
+    display:inline-block;
+    white-space:nowrap;
+    overflow:hidden;
+    animation:typing 4s steps(40,end),
+    blink .7s infinite;
+}
+
+@keyframes typing{
+    from{width:0}
+    to{width:100%}
+}
+
+@keyframes blink{
+    50%{border-color:transparent}
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>❤️ Get Well Soon ❤️</h1>
+
+<div class="typing">
+    My Love, I hope you recover very soon 💖
+</div>
+
+<br><br>
+
+<div class="message">
+    Chahe door hoon, par fikr har pal teri rehti hai,
+
+Teri har takleef se dil ko bhi takleef hoti hai.
+
+Jaldi se theek ho ja meri jaan,
+
+Kyuki teri muskurahat hi meri sabse pyari khushi hai. ❤️🌹
+</div>
+</div>
+
+</div>
+
+<script>
+
+for(let i=0;i<80;i++){
+
+    let heart=document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML="❤️";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.fontSize=(20+Math.random()*40)+"px";
+
+    heart.style.animationDuration=(4+Math.random()*8)+"s";
+
+    heart.style.animationDelay=Math.random()*5+"s";
+
+    document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
